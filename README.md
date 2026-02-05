@@ -1,6 +1,6 @@
 # AI Product Review Advisor
 
-Get buyer-focused insights from real customer reviews. This project loads reviews from multiple sources, analyzes sentiment, extracts need-aware signals, and presents a simple Streamlit app for quick decisions.
+Get buyer-focused insights from real customer reviews. This project loads reviews from multiple datasets of amazon and flipkart from kaggle, analyzes sentiment, extracts need-aware signals, and presents a simple Streamlit app for quick decisions.
 
 ## Features
 
@@ -88,6 +88,3 @@ python test_query_pipeline.py
 - If no relevant reviews are found, the app will suggest broadening the query.
 - For best results, use specific product names and questions.
 
-## License
-
-MIT
