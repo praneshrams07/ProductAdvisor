@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Packaging
+build/
+dist/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+
+# Streamlit
+.streamlit/
+
+# spaCy / NLTK data (if downloaded locally)
+**/spacy_data/
+**/nltk_data/
